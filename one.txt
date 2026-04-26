@@ -1,0 +1,11 @@
+What is Git?
+
+Git is a version control system (VCS) used to track changes in code or files over time.
+
+It helps developers:
+
+Save different versions of their work
+Work in teams without conflict
+Go back to previous versions if something breaks
+
+Git was created by Linus Torvalds
